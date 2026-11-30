@@ -5,14 +5,14 @@
     "open_signal": null,
     "consecutive_losses": 0,
     "timing": {
-      "side": "BUY",
-      "stage": "PRE-TRIGGER",
-      "trigger": 59700.8425,
-      "band": 7.360714285714379,
+      "side": "SELL",
+      "stage": "CONFIRMED ENTRY",
+      "trigger": 59044.9,
+      "band": 10.459285714285901,
       "broken_at": 0,
-      "confirmed_at": 0,
-      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 59,700.84.",
-      "closed_break": false
+      "confirmed_at": 1796047223.9504967,
+      "reason": "\u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 59,044.90.",
+      "closed_break": true
     },
     "pause_until": null
   },
