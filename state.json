@@ -1,17 +1,20 @@
 {
   "XBTUSD": {
     "label": "BTC/USDT",
-    "last_sent": "2026-11-30T14:11:23.248033+00:00",
+    "last_sent": "2026-11-30T14:25:24.218119+00:00",
     "open_signal": null,
-    "consecutive_losses": 2,
+    "consecutive_losses": 0,
     "timing": {
-      "side": null,
-      "stage": "IDLE",
-      "trigger": null,
-      "band": 0,
-      "reason": "\u0644\u0627 \u064a\u0648\u062c\u062f Trigger \u0635\u0627\u0644\u062d."
+      "side": "BUY",
+      "stage": "PRE-TRIGGER",
+      "trigger": 59779.58,
+      "band": 11.125285714285564,
+      "broken_at": 0,
+      "confirmed_at": 0,
+      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 59,779.58.",
+      "closed_break": false
     },
-    "pause_until": null
+    "pause_until": "2026-11-30T18:25:54.024323+00:00"
   },
   "PAXGUSD": {
     "label": "GOLD (PAXG)",
@@ -51,25 +54,18 @@
   "XAUUSD": {
     "label": "GOLD (XAU/USD)",
     "timing": {
-      "side": "SELL",
-      "stage": "MISSED",
-      "trigger": 3614.2546,
-      "band": 0.5048871428571575,
+      "side": "BUY",
+      "stage": "PRE-TRIGGER",
+      "trigger": 3664.4877,
+      "band": 0.42108428571429996,
       "broken_at": 0,
       "confirmed_at": 0,
-      "reason": "\u0641\u0627\u062a \u0648\u0642\u062a \u0627\u0644\u062f\u062e\u0648\u0644 \u2014 \u0644\u0627 \u0645\u0637\u0627\u0631\u062f\u0629.",
-      "closed_break": true
+      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 3,664.49.",
+      "closed_break": false
     },
     "last_sent": "2026-11-30T14:19:54.331538+00:00",
-    "open_signal": {
-      "direction": "SELL",
-      "entry": 3609.3275,
-      "sl": 3611.685442857143,
-      "tp1": 3606.4979685714284,
-      "opened_at": "2026-11-30T14:19:54.331538+00:00",
-      "scalp": true
-    },
-    "consecutive_losses": 0,
+    "open_signal": null,
+    "consecutive_losses": 1,
     "pause_until": null
   }
 }
