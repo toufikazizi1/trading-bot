@@ -5,13 +5,13 @@
     "open_signal": null,
     "consecutive_losses": 0,
     "timing": {
-      "side": "SELL",
+      "side": "BUY",
       "stage": "PRE-TRIGGER",
-      "trigger": 60324.9,
-      "band": 12.225857142857162,
+      "trigger": 61265.4,
+      "band": 13.813714285714491,
       "broken_at": 0,
       "confirmed_at": 0,
-      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 60,324.90.",
+      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 61,265.40.",
       "closed_break": false
     },
     "pause_until": null
@@ -54,25 +54,18 @@
   "XAUUSD": {
     "label": "GOLD (XAU/USD)",
     "timing": {
-      "side": "SELL",
-      "stage": "CONFIRMED ENTRY",
-      "trigger": 3608.679,
-      "band": 0.4797771428571461,
+      "side": "BUY",
+      "stage": "PRE-TRIGGER",
+      "trigger": 3668.328125,
+      "band": 0.5201357142857134,
       "broken_at": 0,
-      "confirmed_at": 1796140274.6839428,
-      "reason": "\u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 3,608.68.",
-      "closed_break": true
+      "confirmed_at": 0,
+      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 3,668.33.",
+      "closed_break": false
     },
     "last_sent": "2026-12-01T15:51:59.881771+00:00",
-    "open_signal": {
-      "direction": "SELL",
-      "entry": 3607.862,
-      "sl": 3609.994342857143,
-      "tp1": 3605.3031885714286,
-      "opened_at": "2026-12-01T15:51:59.881771+00:00",
-      "scalp": true
-    },
-    "consecutive_losses": 2,
-    "pause_until": null
+    "open_signal": null,
+    "consecutive_losses": 0,
+    "pause_until": "2026-12-01T19:55:44.981085+00:00"
   }
 }
