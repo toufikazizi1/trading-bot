@@ -64,15 +64,8 @@
       "closed_break": false
     },
     "last_sent": "2026-12-03T00:45:11.200326+00:00",
-    "open_signal": {
-      "direction": "SELL",
-      "entry": 3641.559,
-      "sl": 3643.0156236000003,
-      "tp1": 3639.81105168,
-      "opened_at": "2026-12-03T00:45:11.200326+00:00",
-      "scalp": true
-    },
-    "consecutive_losses": 0,
+    "open_signal": null,
+    "consecutive_losses": 1,
     "pause_until": null
   }
 }
