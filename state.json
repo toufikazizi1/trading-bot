@@ -8,7 +8,7 @@
       "side": "BUY",
       "stage": "PRE-TRIGGER",
       "trigger": 53526.96,
-      "band": 19.118571428571617,
+      "band": 20.523857142857366,
       "broken_at": 0,
       "confirmed_at": 0,
       "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 53,526.96.",
@@ -57,15 +57,15 @@
       "side": "BUY",
       "stage": "PRE-TRIGGER",
       "trigger": 3751.4215000000004,
-      "band": 0.5872371428571426,
+      "band": 0.5666014285714164,
       "broken_at": 0,
       "confirmed_at": 0,
       "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 3,751.42.",
       "closed_break": false
     },
-    "last_sent": "2026-12-04T02:52:24.752114+00:00",
+    "last_sent": "2026-12-04T03:01:53.944852+00:00",
     "open_signal": null,
-    "consecutive_losses": 0,
+    "consecutive_losses": 1,
     "pause_until": null
   }
 }
