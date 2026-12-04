@@ -1,20 +1,20 @@
 {
   "XBTUSD": {
     "label": "BTC/USDT",
-    "last_sent": "2026-12-04T02:55:07.914848+00:00",
+    "last_sent": "2026-12-04T03:19:53.796814+00:00",
     "open_signal": null,
-    "consecutive_losses": 2,
+    "consecutive_losses": 0,
     "timing": {
-      "side": "SELL",
+      "side": "BUY",
       "stage": "PRE-TRIGGER",
-      "trigger": 51814.755,
-      "band": 23.230285714285845,
+      "trigger": 53267.534999999996,
+      "band": 20.370857142857254,
       "broken_at": 0,
       "confirmed_at": 0,
-      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 51,814.75.",
+      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 53,267.53.",
       "closed_break": false
     },
-    "pause_until": null
+    "pause_until": "2026-12-04T07:20:39.009952+00:00"
   },
   "PAXGUSD": {
     "label": "GOLD (PAXG)",
@@ -56,8 +56,8 @@
     "timing": {
       "side": "SELL",
       "stage": "MISSED",
-      "trigger": 3700.122,
-      "band": 0.5444871428571507,
+      "trigger": 3701.141825,
+      "band": 0.538752857142872,
       "broken_at": 0,
       "confirmed_at": 0,
       "reason": "\u0641\u0627\u062a \u0648\u0642\u062a \u0627\u0644\u062f\u062e\u0648\u0644 \u2014 \u0644\u0627 \u0645\u0637\u0627\u0631\u062f\u0629.",
