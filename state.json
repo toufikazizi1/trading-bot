@@ -1,7 +1,7 @@
 {
   "XBTUSD": {
     "label": "BTC/USDT",
-    "last_sent": "2026-12-07T01:49:29.308054+00:00",
+    "last_sent": "2026-12-07T02:49:38.173989+00:00",
     "open_signal": null,
     "consecutive_losses": 0,
     "timing": {
@@ -54,13 +54,13 @@
       "side": "BUY",
       "stage": "PRE-TRIGGER",
       "trigger": 3818.1921,
-      "band": 0.5880728571428517,
+      "band": 0.4952314285714172,
       "broken_at": 0,
       "confirmed_at": 0,
       "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 3,818.19.",
       "closed_break": false
     },
-    "last_sent": "2026-12-07T01:51:00.589334+00:00",
+    "last_sent": "2026-12-07T02:51:08.984764+00:00",
     "open_signal": null,
     "consecutive_losses": 2,
     "pause_until": null
