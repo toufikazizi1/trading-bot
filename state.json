@@ -54,18 +54,18 @@
   "XAUUSD": {
     "label": "GOLD (XAU/USD)",
     "timing": {
-      "side": "SELL",
+      "side": "BUY",
       "stage": "PRE-TRIGGER",
-      "trigger": 3755.2983,
-      "band": 0.364114285714282,
+      "trigger": 3771.597,
+      "band": 0.36564428571427793,
       "broken_at": 0,
       "confirmed_at": 0,
-      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 3,755.30.",
+      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 3,771.60.",
       "closed_break": false
     },
-    "last_sent": "2026-12-07T07:11:27.397194+00:00",
+    "last_sent": "2026-12-07T07:39:42.395786+00:00",
     "open_signal": null,
-    "consecutive_losses": 0,
+    "consecutive_losses": 1,
     "pause_until": null
   }
 }
