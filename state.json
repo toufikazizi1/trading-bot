@@ -1,8 +1,15 @@
 {
   "XBTUSD": {
     "label": "BTC/USDT",
-    "last_sent": "2026-12-07T12:41:55.171710+00:00",
-    "open_signal": null,
+    "last_sent": "2026-12-07T12:58:11.704535+00:00",
+    "open_signal": {
+      "direction": "SELL",
+      "entry": 46802.8,
+      "sl": 46868.497142857144,
+      "tp1": 46723.963428571435,
+      "opened_at": "2026-12-07T12:58:11.704535+00:00",
+      "scalp": true
+    },
     "consecutive_losses": 0,
     "timing": {
       "side": null,
@@ -51,18 +58,15 @@
   "XAUUSD": {
     "label": "GOLD (XAU/USD)",
     "timing": {
-      "side": "BUY",
-      "stage": "PRE-TRIGGER",
-      "trigger": 3792.565375,
-      "band": 0.38390142857141585,
-      "broken_at": 0,
-      "confirmed_at": 0,
-      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 3,792.57.",
-      "closed_break": false
+      "side": null,
+      "stage": "IDLE",
+      "trigger": null,
+      "band": 0,
+      "reason": "\u0644\u0627 \u064a\u0648\u062c\u062f Trigger \u0635\u0627\u0644\u062d."
     },
-    "last_sent": "2026-12-07T12:22:41.437504+00:00",
+    "last_sent": "2026-12-07T12:57:27.652021+00:00",
     "open_signal": null,
-    "consecutive_losses": 0,
+    "consecutive_losses": 1,
     "pause_until": null
   }
 }
