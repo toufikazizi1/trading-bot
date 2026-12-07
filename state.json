@@ -1,18 +1,25 @@
 {
   "XBTUSD": {
     "label": "BTC/USDT",
-    "last_sent": "2026-12-07T10:28:25.346416+00:00",
-    "open_signal": null,
+    "last_sent": "2026-12-07T11:10:26.055242+00:00",
+    "open_signal": {
+      "direction": "SELL",
+      "entry": 47584.8,
+      "sl": 47643.47428571429,
+      "tp1": 47514.39085714286,
+      "opened_at": "2026-12-07T11:10:26.055242+00:00",
+      "scalp": true
+    },
     "consecutive_losses": 0,
     "timing": {
-      "side": "BUY",
-      "stage": "PRE-TRIGGER",
-      "trigger": 48536.755,
-      "band": 11.753999999999964,
+      "side": "SELL",
+      "stage": "CONFIRMED ENTRY",
+      "trigger": 47593.8,
+      "band": 13.201714285714228,
       "broken_at": 0,
-      "confirmed_at": 0,
-      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 48,536.75.",
-      "closed_break": false
+      "confirmed_at": 1796641826.0549521,
+      "reason": "\u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 47,593.80.",
+      "closed_break": true
     },
     "pause_until": null
   },
