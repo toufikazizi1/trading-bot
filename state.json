@@ -56,7 +56,7 @@
     "timing": {
       "side": "SELL",
       "stage": "MISSED",
-      "trigger": 3776.4775999999997,
+      "trigger": 3773.9035000000003,
       "band": 0.35,
       "broken_at": 0,
       "confirmed_at": 0,
@@ -64,15 +64,8 @@
       "closed_break": true
     },
     "last_sent": "2026-12-08T12:31:13.258095+00:00",
-    "open_signal": {
-      "direction": "SELL",
-      "entry": 3770.511,
-      "sl": 3772.0192044,
-      "tp1": 3768.70115472,
-      "opened_at": "2026-12-08T12:31:13.258095+00:00",
-      "scalp": true
-    },
-    "consecutive_losses": 1,
+    "open_signal": null,
+    "consecutive_losses": 0,
     "pause_until": null
   }
 }
