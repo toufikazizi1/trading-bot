@@ -1,25 +1,18 @@
 {
   "XBTUSD": {
     "label": "BTC/USDT",
-    "last_sent": "2026-12-09T14:24:21.159361+00:00",
-    "open_signal": {
-      "direction": "BUY",
-      "entry": 49489.6,
-      "sl": 49433.148571428566,
-      "tp1": 49557.341714285714,
-      "opened_at": "2026-12-09T14:24:21.159361+00:00",
-      "scalp": true
-    },
-    "consecutive_losses": 2,
+    "last_sent": "2026-12-09T14:29:20.638615+00:00",
+    "open_signal": null,
+    "consecutive_losses": 0,
     "timing": {
       "side": "BUY",
-      "stage": "PRE-TRIGGER",
-      "trigger": 49799.840000000004,
-      "band": 12.180857142857162,
+      "stage": "CONFIRMED ENTRY",
+      "trigger": 49622.7,
+      "band": 14.487428571428513,
       "broken_at": 0,
-      "confirmed_at": 0,
-      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 49,799.84.",
-      "closed_break": false
+      "confirmed_at": 1796826620.8992615,
+      "reason": "\u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 49,622.70.",
+      "closed_break": true
     },
     "pause_until": null
   },
@@ -61,25 +54,18 @@
   "XAUUSD": {
     "label": "GOLD (XAU/USD)",
     "timing": {
-      "side": "BUY",
-      "stage": "CONFIRMED ENTRY",
-      "trigger": 3784.603,
+      "side": "SELL",
+      "stage": "PRE-TRIGGER",
+      "trigger": 3772.6522,
       "band": 0.35,
       "broken_at": 0,
-      "confirmed_at": 1796826337.3350294,
-      "reason": "\u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 3,784.60.",
-      "closed_break": true
+      "confirmed_at": 0,
+      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 3,772.65.",
+      "closed_break": false
     },
     "last_sent": "2026-12-09T14:25:37.335276+00:00",
-    "open_signal": {
-      "direction": "BUY",
-      "entry": 3785.148,
-      "sl": 3783.616742857143,
-      "tp1": 3786.985508571429,
-      "opened_at": "2026-12-09T14:25:37.335276+00:00",
-      "scalp": true
-    },
-    "consecutive_losses": 2,
-    "pause_until": null
+    "open_signal": null,
+    "consecutive_losses": 0,
+    "pause_until": "2026-12-09T18:28:51.472312+00:00"
   }
 }
