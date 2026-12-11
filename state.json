@@ -5,13 +5,13 @@
     "open_signal": null,
     "consecutive_losses": 0,
     "timing": {
-      "side": "BUY",
+      "side": "SELL",
       "stage": "PRE-TRIGGER",
-      "trigger": 47210.305,
-      "band": 9.827999999999738,
+      "trigger": 46782.515,
+      "band": 10.0169999999997,
       "broken_at": 0,
       "confirmed_at": 0,
-      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 47,210.31.",
+      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 46,782.51.",
       "closed_break": false
     },
     "pause_until": null
@@ -56,11 +56,11 @@
     "timing": {
       "side": "SELL",
       "stage": "CONFIRMED ENTRY",
-      "trigger": 3647.244,
-      "band": 0.4329128571428431,
+      "trigger": 3647.326,
+      "band": 0.414835714285701,
       "broken_at": 0,
-      "confirmed_at": 1796956656.0335367,
-      "reason": "\u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 3,647.24.",
+      "confirmed_at": 1796956986.3987217,
+      "reason": "\u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 3,647.33.",
       "closed_break": false
     },
     "last_sent": "2026-12-11T02:34:36.940046+00:00",
