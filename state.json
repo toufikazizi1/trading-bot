@@ -56,16 +56,16 @@
     "timing": {
       "side": "SELL",
       "stage": "PRE-TRIGGER",
-      "trigger": 3648.626725,
-      "band": 0.4765757142856968,
+      "trigger": 3713.4918000000002,
+      "band": 0.35,
       "broken_at": 0,
       "confirmed_at": 0,
-      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 3,648.63.",
+      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 3,713.49.",
       "closed_break": false
     },
-    "last_sent": "2026-12-11T08:33:53.734364+00:00",
+    "last_sent": "2026-12-11T12:39:06.736999+00:00",
     "open_signal": null,
     "consecutive_losses": 0,
-    "pause_until": "2026-12-11T12:38:53.610503+00:00"
+    "pause_until": null
   }
 }
