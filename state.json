@@ -2,21 +2,17 @@
   "XBTUSD": {
     "label": "BTC/USDT",
     "last_sent": "2026-12-11T14:58:41.611437+00:00",
-    "open_signal": {
-      "direction": "SELL",
-      "entry": 45688.2,
-      "sl": 45775.57714285714,
-      "tp1": 45583.347428571426,
-      "opened_at": "2026-12-11T14:58:41.611437+00:00",
-      "scalp": true
-    },
-    "consecutive_losses": 0,
+    "open_signal": null,
+    "consecutive_losses": 1,
     "timing": {
-      "side": null,
-      "stage": "IDLE",
-      "trigger": null,
-      "band": 0,
-      "reason": "\u0644\u0627 \u064a\u0648\u062c\u062f Trigger \u0635\u0627\u0644\u062d."
+      "side": "BUY",
+      "stage": "PRE-TRIGGER",
+      "trigger": 46804.76,
+      "band": 19.6662857142856,
+      "broken_at": 0,
+      "confirmed_at": 0,
+      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 46,804.76.",
+      "closed_break": false
     },
     "pause_until": null
   },
@@ -64,8 +60,15 @@
       "band": 0,
       "reason": "\u0644\u0627 \u064a\u0648\u062c\u062f Trigger \u0635\u0627\u0644\u062d."
     },
-    "last_sent": "2026-12-11T14:48:17.726537+00:00",
-    "open_signal": null,
+    "last_sent": "2026-12-11T15:05:57.602908+00:00",
+    "open_signal": {
+      "direction": "SELL",
+      "entry": 3690.861,
+      "sl": 3695.0584285714285,
+      "tp1": 3685.8240857142855,
+      "opened_at": "2026-12-11T15:05:57.602908+00:00",
+      "scalp": true
+    },
     "consecutive_losses": 0,
     "pause_until": null
   }
