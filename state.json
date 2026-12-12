@@ -6,12 +6,12 @@
     "consecutive_losses": 2,
     "timing": {
       "side": "BUY",
-      "stage": "PRE-TRIGGER",
-      "trigger": 47338.4775,
-      "band": 8.719714285714154,
+      "stage": "CONFIRMED ENTRY",
+      "trigger": 47518.759999999995,
+      "band": 11.273142857142988,
       "broken_at": 0,
-      "confirmed_at": 0,
-      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 47,338.48.",
+      "confirmed_at": 1797038625.247152,
+      "reason": "\u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 47,518.76.",
       "closed_break": false
     },
     "pause_until": null
