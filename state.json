@@ -2,26 +2,19 @@
   "XBTUSD": {
     "label": "BTC/USDT",
     "last_sent": "2026-12-12T13:05:21.515439+00:00",
-    "open_signal": {
-      "direction": "BUY",
-      "entry": 47750.0,
-      "sl": 47729.03428571429,
-      "tp1": 47775.15885714286,
-      "opened_at": "2026-12-12T13:05:21.515439+00:00",
-      "scalp": true
-    },
-    "consecutive_losses": 2,
+    "open_signal": null,
+    "consecutive_losses": 0,
     "timing": {
       "side": "BUY",
-      "stage": "CONFIRMED ENTRY",
-      "trigger": 47739.1,
-      "band": 4.7172857142854525,
+      "stage": "PRE-TRIGGER",
+      "trigger": 47750.0,
+      "band": 4.445999999999663,
       "broken_at": 0,
-      "confirmed_at": 1797080721.5152757,
-      "reason": "\u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 47,739.10.",
-      "closed_break": true
+      "confirmed_at": 0,
+      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 47,750.00.",
+      "closed_break": false
     },
-    "pause_until": null
+    "pause_until": "2026-12-12T17:07:06.772512+00:00"
   },
   "PAXGUSD": {
     "label": "GOLD (PAXG)",
