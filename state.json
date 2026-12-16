@@ -1,9 +1,9 @@
 {
   "XBTUSD": {
     "label": "BTC/USDT",
-    "last_sent": "2026-12-16T20:04:16.063998+00:00",
+    "last_sent": "2026-12-16T20:42:47.516309+00:00",
     "open_signal": null,
-    "consecutive_losses": 1,
+    "consecutive_losses": 2,
     "timing": {
       "side": null,
       "stage": "IDLE",
