@@ -1,16 +1,16 @@
 {
   "XBTUSD": {
     "label": "BTC/USDT",
-    "last_sent": "2026-12-17T12:12:08.006989+00:00",
+    "last_sent": "2026-12-17T12:16:07.256755+00:00",
     "open_signal": {
       "direction": "BUY",
-      "entry": 45711.8,
-      "sl": 45686.845714285715,
-      "tp1": 45741.745142857144,
-      "opened_at": "2026-12-17T12:12:08.006989+00:00",
+      "entry": 45728.5,
+      "sl": 45704.82,
+      "tp1": 45756.916,
+      "opened_at": "2026-12-17T12:16:07.256755+00:00",
       "scalp": true
     },
-    "consecutive_losses": 0,
+    "consecutive_losses": 1,
     "timing": {
       "side": null,
       "stage": "IDLE",
