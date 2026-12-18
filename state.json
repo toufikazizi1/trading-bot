@@ -58,15 +58,8 @@
       "reason": "\u0644\u0627 \u064a\u0648\u062c\u062f Trigger \u0635\u0627\u0644\u062d."
     },
     "last_sent": "2026-12-18T00:39:15.037536+00:00",
-    "open_signal": {
-      "direction": "SELL",
-      "entry": 3687.862,
-      "sl": 3689.3371448000003,
-      "tp1": 3686.09182624,
-      "opened_at": "2026-12-18T00:39:15.037536+00:00",
-      "scalp": true
-    },
-    "consecutive_losses": 1,
+    "open_signal": null,
+    "consecutive_losses": 2,
     "pause_until": null
   }
 }
