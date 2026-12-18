@@ -8,7 +8,7 @@
       "side": "BUY",
       "stage": "PRE-TRIGGER",
       "trigger": 45347.335,
-      "band": 14.326714285714324,
+      "band": 13.124571428571558,
       "broken_at": 0,
       "confirmed_at": 0,
       "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 45,347.33.",
@@ -54,25 +54,18 @@
   "XAUUSD": {
     "label": "GOLD (XAU/USD)",
     "timing": {
-      "side": "SELL",
+      "side": "BUY",
       "stage": "PRE-TRIGGER",
-      "trigger": 3631.611,
-      "band": 0.3865628571428546,
+      "trigger": 3658.6502,
+      "band": 0.39421285714285786,
       "broken_at": 0,
       "confirmed_at": 0,
-      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 3,631.61.",
-      "closed_break": true
+      "reason": "\u0646\u0646\u062a\u0638\u0631 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u062e\u0627\u0631\u062c 3,658.65.",
+      "closed_break": false
     },
     "last_sent": "2026-12-18T15:39:27.977251+00:00",
-    "open_signal": {
-      "direction": "SELL",
-      "entry": 3632.183,
-      "sl": 3634.0440857142858,
-      "tp1": 3629.949697142857,
-      "opened_at": "2026-12-18T15:39:27.977251+00:00",
-      "scalp": true
-    },
-    "consecutive_losses": 1,
+    "open_signal": null,
+    "consecutive_losses": 2,
     "pause_until": null
   }
 }
